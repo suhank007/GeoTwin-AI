@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="1000" cy="150" r="220" fill="url(#glow)"/>
+
+  <!-- simple globe motif -->
+  <g transform="translate(150,150)" stroke="#22d3ee" stroke-width="1.5" fill="none" opacity="0.55">
+    <circle r="85"/>
+    <ellipse rx="85" ry="30"/>
+    <ellipse rx="85" ry="55"/>
+    <line x1="-85" y1="0" x2="85" y2="0"/>
+    <line x1="0" y1="-85" x2="0" y2="85"/>
+  </g>
+
+  <text x="290" y="145" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#f9fafb">GeoTwin AI</text>
+  <text x="292" y="185" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#94a3b8">AI Decision Intelligence Platform</text>
+
+  <text x="1180" y="285" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#475569">PLACEHOLDER BANNER — replace in assets/banner-placeholder.svg</text>
+</svg>
